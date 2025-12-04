@@ -233,15 +233,15 @@ h5 {
   display: flex;
   flex: 1 1 356px;
   justify-content: flex-end;
-  
+   /* align-items: flex-start; */
 }
 
 .hero-img img {
-   width: 350px;     
-   height: 350px;     
+   width: 400px;     
+   height: 300px;     
    border: 1px solid #fff; 
    display: block;
-   margin: 0 auto;  
+   margin: 0 auto;
 }
 
 
